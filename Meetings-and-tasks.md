@@ -17,6 +17,9 @@
 # For the end of January
 
    * Select two time series that appear quite different in the *H*x*C* plane
+   * Draw their points with their confidence intervals
+   * Subset each time series in "small" disjoint pieces and compute their points with confidence intervals
+   * Overlap the results
 
 # For the end of March
 
