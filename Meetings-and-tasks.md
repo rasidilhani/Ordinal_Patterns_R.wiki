@@ -15,6 +15,6 @@
 
 * Analyse the R packages that compute *H* and/or *C*. Include those that are not in CRAN. Check what they provide and any restrictions. Assess the quality of their documentation.
 * Collect all the literature that has cited the paper by Bandt & Pompe (2002)
-* Select those that make their data available
+* Select those that make their data available, either directly or by reference that works
 * Download the data
 * Check if their conclusions hold after adding confidence intervals for *H* and *C*
