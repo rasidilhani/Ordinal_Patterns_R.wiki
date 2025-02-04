@@ -26,5 +26,20 @@
 * Analyse the R packages that compute *H* and/or *C*. Include those that are not in CRAN. Check what they provide and any restrictions. Assess the quality of their documentation.
 * Collect all the literature that has cited the paper by Bandt & Pompe (2002)
 * Select those that make their data available, either directly or by reference that works
+   * Are the data in the form of a time series? If yes,
+   * Do the data require additional processing? If no,
 * Download the data
 * Check if their conclusions hold after adding confidence intervals for *H* and *C*
+
+# For 11 February 2025
+
+* The Introduction through Grammarly or any other spell/grammar checker
+* Make it flow logically, concatenate the ideas
+* In the repo
+* The tasks for the end of January
+
+# General Original objective
+
+* Define a data base of time series for clustering, i.e., finding similar time series.
+* Extract all the features we know from their Bandt & Pompe symbolization (Shannon, Tsallis and Renyi entropies, Fisher information measure, complexities, and the available confidence intervals)
+* Use those features for time series clustering
