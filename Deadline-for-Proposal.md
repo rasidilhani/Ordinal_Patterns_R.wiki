@@ -1,4 +1,5 @@
 Produce code that runs independently, not exclusively as batch; this will allow us to experiment
+Do not relive exclusively in ChatGpt
 
 
 
