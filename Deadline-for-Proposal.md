@@ -5,7 +5,7 @@ Do not relive exclusively in ChatGpt
 
 ***** Proposal tasks
 
-* Never put the results of compiling in the repo
+* Never put the results of compiling text in the repo
 
 * Rasika hands over to Alejandro 28/03/2025
 
@@ -13,4 +13,4 @@ Do not relive exclusively in ChatGpt
 
 * Deliver to school 23/05/2025
 
-* Deadline for Proposal defence  27/June
+* Deadline for Proposal defence  27/June 2025
