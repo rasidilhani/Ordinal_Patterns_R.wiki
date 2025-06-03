@@ -1,8 +1,8 @@
 1. Make a short description of the history of the evolution of entropy and complexity
 2. Create an error-free JabRef file
 3. Create groups for the reference file
-  1. Use bibliometrix to find topics
-  1. Use Rayyan
+   1. Use bibliometrix to find topics
+   1. Use Rayyan
 4. Do a systematic literature review 
 
 Bandt and Pompe introduced a method for symbolizing time series in 2002, based on two key parameters: embedding dimension and time delay. In their approach, a time series is converted into a sequence of symbols, which are then used to estimate a probability distribution, often represented as a histogram. From this probability distribution, they calculate permutation entropy.
