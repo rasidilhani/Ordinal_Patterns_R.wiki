@@ -9,6 +9,11 @@ Proposed structure:
   - The Bandt-Pompe approach: its success and its limitations
   - General and specific objectives of your work
 * Literature review: which statistical results do we know about features from ordinal patterns? (This will be expanded in the final thesis)
+   - Introduction and methodology
+      - Data collection
+      - Bibliometrix - the tool and basic concepts
+      - Identifying topics for the literature review
+   - Literature review
 * Methodology
   - Definition of time series
   - Time series -> symbols -> histogram (estimator of a probability function) -> Entropy - Complexity
