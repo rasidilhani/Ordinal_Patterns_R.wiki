@@ -34,12 +34,19 @@
 # For 11 February 2025
 
 * The Introduction through Grammarly or any other spell/grammar checker
-* Make it flow logically, concatenate the ideas
+* Make it flow logically, and concatenate the ideas
 * In the repo
 * The tasks for the end of January
 
 # General Original objective
 
-* Define a data base of time series for clustering, i.e., finding similar time series.
+* Define a database of time series for clustering, i.e., finding similar time series.
 * Extract all the features we know from their Bandt & Pompe symbolization (Shannon, Tsallis and Renyi entropies, Fisher information measure, complexities, and the available confidence intervals)
 * Use those features for time series clustering
+
+# Meeting 14 July 2025
+
+* The BibTeX file still has errors, e.g., "Sar" instead of "{SAR}", and a single dash between pages
+* Why are you citing conference papers when there are more complete journal articles, e.g., Chagas2020a?
+* Your references must be consistent. Either use full names or abbreviated forms (preferred).
+* Review the Central Limit Theorem and the Law of Large Numbers (the two main theorems about asymptotic properties).
