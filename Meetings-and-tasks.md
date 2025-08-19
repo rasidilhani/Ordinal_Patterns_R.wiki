@@ -51,3 +51,10 @@
 * Why are you citing conference papers when there are more complete journal articles, e.g., Chagas2020a?
 * Your references must be consistent. Either use full names or abbreviated forms (preferred).
 * Review the Central Limit Theorem and the Law of Large Numbers (the two main theorems about asymptotic properties).
+
+# Meeting 20 August 2025
+
+* Create a benchmark for time series clustering using simulated data, e.g.,:
+   * Different ARMA models (series lengths, parameters)
+   * "Addition" of deterministic chaos
+   * **For 27 August**, Rasika will propose the parametric space of the simulation study. Base this proposal on your previous experience, e.g., you know that very long time series are problematic; also, you have an idea of the length of the time series we want to analyse. 
