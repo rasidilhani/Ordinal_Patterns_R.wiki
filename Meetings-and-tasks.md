@@ -57,4 +57,8 @@
 * Create a benchmark for time series clustering using simulated data, e.g.,:
    * Different ARMA models (series lengths, parameters)
    * "Addition" of deterministic chaos
-   * **For 27 August**, Rasika will propose the parametric space of the simulation study. Base this proposal on your previous experience, e.g., you know that very long time series are problematic; also, you have an idea of the length of the time series we want to analyse. 
+   * **For 27 August**, Rasika will propose the parametric space of the simulation study. Based on your previous experience, e.g., you know that very long time series are problematic; also, you have an idea of the length of the time series we want to analyse. 
+   * Rasika must report details about the ECG datasets she has found. Are these data already clustered/classified in the literature?
+   * Rasika must always bring validated quality references and citations.
+   * Rasika will bring another possible dataset for clustering/classification
+   * Rasika will browse carefully timeseriesclassification.com 
