@@ -43,6 +43,7 @@
 * Define a database of time series for clustering, i.e., finding similar time series.
 * Extract all the features we know from their Bandt & Pompe symbolization (Shannon, Tsallis and Renyi entropies, Fisher information measure, complexities, and the available confidence intervals)
 * Use those features for time series clustering
+* Study regression techniques because they might be useful for this task
 
 # Meeting 14 July 2025
 
