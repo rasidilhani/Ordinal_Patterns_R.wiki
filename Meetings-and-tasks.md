@@ -62,3 +62,29 @@
    * Rasika must always bring validated quality references and citations.
    * Rasika will bring another possible dataset for clustering/classification
    * Rasika will browse carefully timeseriesclassification.com 
+
+# Meeting on 22 October 2025
+
+* Ordinal Pattern Analysis
+  * Select appropriate embedding dimension and time delay for computing ordinal patterns of each time series.
+  * Compute the histogram of ordinal patterns.
+
+* Entropy–Complexity Plane Analysis
+  * Calculate the Shannon entropy and statistical complexity for each time series.
+  * Plot all time series as individual points in the entropy–complexity plane.
+  * Identify and highlight the median entropy and complexity point in the plane (median of each data set).
+
+* Entropy Measure
+  * compute:
+    * Shannon entropy
+    * Jensen–Shannon distance
+    * Statistical complexity
+  * Additionally, compute:
+    * Other types of entropy (e.g., Rényi entropy, Tsallis entropy, Fisher information measure)
+    * Other forms of disequilibrium and complexity
+
+* Visualization and Clustering
+  * Plot all computed entropy–complexity pairs for each time series in the entropy–complexity plane.
+  * Analyze the distribution of points with the goal of identifying clusters or patterns among time series.
+
+
