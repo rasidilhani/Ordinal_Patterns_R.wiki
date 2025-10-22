@@ -65,6 +65,8 @@
 
 # Meeting on 22 October 2025
 
+Rasika needs to bring these completed tasks on 29th October
+ 
 * Ordinal Pattern Analysis
   * Select appropriate embedding dimension and time delay for computing ordinal patterns of each time series.
   * Compute the histogram of ordinal patterns.
@@ -85,6 +87,6 @@
 
 * Visualization and Clustering
   * Plot all computed entropy–complexity pairs for each time series in the entropy–complexity plane.
-  * Analyze the distribution of points with the goal of identifying clusters or patterns among time series.
+  * Analyze the distribution of points to identify clusters among time series.
 
 
