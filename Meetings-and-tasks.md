@@ -89,4 +89,25 @@ Rasika needs to bring these completed tasks on 29th October
   * Plot all computed entropy–complexity pairs for each time series in the entropy–complexity plane.
   * Analyze the distribution of points to identify clusters among time series.
 
+# Meeting on the 4th November
 
+Rasika needs to bring these completed tasks on 12th November
+
+* Model Selection:
+  * Select three representative ARMA model cases — two extreme cases located far apart and one central case — based on their positions in the previously         
+    obtained entropy–complexity (H–C) plane.
+
+* Time Series Simulation:
+  * For each selected model, generate time series data with lengths of 5,000 and 10,000 observations. Perform 100 independent replications for each time   
+    series length to ensure statistical reliability.
+
+* Entropy and Complexity Computation:
+  * Compute the Shannon entropy and corresponding statistical complexity for each simulated time series.
+  * Repeat the process as was done in the previous week's task.
+  
+* Additional Task- Model Classification via Heat Map:
+  * Generate a heat map representation of the computed entropy–complexity values (using Shannon entropy) to visualize and classify the ARMA models.
+    The heat map should illustrate how different models cluster or diverge in the entropy–complexity plane, enabling the identification of distinct  
+    dynamical regimes or model families.
+    Regions of higher density in the heat map will correspond to areas where models exhibit similar complexity and randomness properties, facilitating    
+    comparative interpretation of model behavior.
